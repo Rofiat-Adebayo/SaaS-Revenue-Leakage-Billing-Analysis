@@ -111,7 +111,7 @@ The final revenue leakage analysis identified **£2,416.00 in potential revenue 
 - **£1,200.00** was identified from missed or overdue payments.
 - **7 unique customers** were affected across the identified leakage categories.
 - Missed payments represented the **largest identified component** of potential leakage, accounting for approximately **56.5%** of the total.
-- Overall, the analysis identified **£2,124.00 in potential financial exposure** requiring further investigation.
+- Overall, the analysis identified **£2,416.00 in potential financial exposure** requiring further investigation.
 
 
 
@@ -1292,7 +1292,7 @@ constraints, and inserts the sample data.
 
 This project demonstrates how SQL can be used to investigate potential revenue leakage within a SaaS business by combining customer, subscription, billing, discount, product usage, and payment data.
 
-The analysis identified **£2,124.00 in potential revenue leakage** across under-billing, excessive discounts, and missed payments, with **7 unique customers** having at least one potential leakage issue during the review period.
+The analysis identified **£2,416.00 in potential revenue leakage** across under-billing, excessive discounts, and missed payments, with **7 unique customers** having at least one potential leakage issue during the review period.
 
 Beyond identifying individual discrepancies, the project demonstrates an end-to-end SQL workflow covering:
 

@@ -1042,7 +1042,7 @@ FROM AffectedCustomers;
 
 ### Result Analysis
 
-The final analysis identified **£2,124.00 in potential revenue leakage** across the June–August 2026 review period.
+The final analysis identified **£2,416.00 in potential revenue leakage** across the June–August 2026 review period.
 
 - **Under-billing:** £710.00
 - **Excessive discounts:** £506.00
@@ -1058,10 +1058,10 @@ A total of **7 unique customers** were identified with at least one potential re
 
 ### Key Findings
 
-- **£2,124.00** in total potential revenue leakage was identified.
+- **£2,416.00** in total potential revenue leakage was identified.
 - **Missed payments** represented the largest component at **£1,200.00**, accounting for approximately **56.5%** of the total.
 - **Under-billing** accounted for **£710.00**, or approximately **33.4%** of the total.
-- **Excessive discounts** accounted for **£214.00**, or approximately **10.1%** of the total.
+- **Excessive discounts** accounted for **£506.00**, or approximately **20.94%.** of the total.
 - **7 unique customers** had at least one potential revenue leakage issue.
 - Missed payments and under-billing were the two largest sources of identified financial exposure in the sample data.
 

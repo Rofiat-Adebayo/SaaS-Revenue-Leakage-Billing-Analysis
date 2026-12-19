@@ -1146,10 +1146,10 @@ The analysis demonstrates how SQL can be used as a revenue assurance tool to ide
 The findings highlight three key areas requiring attention:
 
 - **Under-billing:** £710.00 in potential under-billing was identified across four customers, indicating that billing records should be monitored against expected charges.
-- **Excessive discounts:** £214.00 in potential leakage was associated with discounts exceeding the defined product-level thresholds, highlighting the importance of discount controls.
+- **Excessive discounts:** £506.00 in potential leakage was associated with discounts exceeding the defined product-level thresholds, highlighting the importance of discount controls.
 - **Missed payments:** £1,200.00 in unpaid or overdue invoices was identified across three customers, representing the largest component of the potential leakage.
 
-Overall, the analysis identified **£2,124.00 in potential revenue leakage across 7 unique customers** during the review period.
+Overall, the analysis identified **£2,416.00 in potential revenue leakage across 7 unique customers** during the review period.
 
 From a business perspective, the analysis shows how structured SQL checks can help organisations:
 
